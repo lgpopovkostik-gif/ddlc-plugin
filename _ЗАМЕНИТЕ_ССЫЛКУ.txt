@@ -1,0 +1,6 @@
+В index.html замените https://github.com/USER/REPO/releases/download/v1.10.1
+на ссылку вашего релиза:
+https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПО/releases/download/v1.10.1
+
+Затем загрузите index.html и папку assets в репозиторий и включите GitHub Pages
+(Settings -> Pages -> Deploy from a branch -> main / (root) -> Save).

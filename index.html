@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Doki Doki Literature Club — офлайн-плагин для AyuGram · скачать</title>
+    <meta name="description" content="Doki Doki Literature Club офлайн-плагином для AyuGram: все 4 акта, полная озвучка RU/EN, 10 стилей, 54 трека, 22 достижения и секретный режим Доктора Думы. Скачать v1.10.1 (150 МБ).">
+    <meta name="theme-color" content="#120a1c">
+    <meta property="og:title" content="Doki Doki Literature Club — офлайн-плагин для AyuGram">
+    <meta property="og:description" content="Все 4 акта, озвучка RU/EN, 10 стилей, 54 трека и секретный режим Доктора Думы. v1.10.1 — 150 МБ.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/img/menu_newyear.webp">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/logo-192.png">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+    <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Doki Doki Literature Club — наверх">
+            <img class="brand-logo" src="assets/img/logo-192.png" alt="" width="44" height="44">
+            <span class="brand-text">
+                <strong>Doki Doki Literature Club</strong>
+                <small>офлайн-плагин для AyuGram</small>
+            </span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Разделы сайта">
+            <a href="#features">Возможности</a>
+            <a href="#screens">Скриншоты</a>
+            <a href="#install">Установка</a>
+            <a href="#changes">Изменения</a>
+            <a href="#faq">FAQ</a>
+            <a class="btn btn-small btn-primary nav-dl" href="https://github.com/USER/REPO/releases/download/v1.10.1/DDLC_Offline_AyuGram_v1_10_1.plugin" download>Скачать · 150 МБ</a>
+        </nav>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-decor" aria-hidden="true">
+            <span class="blob blob-a"></span>
+            <span class="blob blob-b"></span>
+            <span class="dots"></span>
+        </div>
+        <div class="wrap hero-grid">
+            <div class="hero-copy">
+                <span class="badge"><i class="dot"></i> v1.10.1 · 28 декабря 2026</span>
+                <h1>Doki Doki Literature Club<br><span class="grad">офлайн-плагин для AyuGram</span></h1>
+                <p class="lead">Все четыре акта и все маршруты, полная озвучка на русском и английском, 10 стилей оформления, 54 трека в Музыкальной комнате, 22 достижения и секретный режим Доктора Думы — в одном плагине. Полностью офлайн, без рекламы и без интернета.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary btn-big" id="dl-main" href="https://github.com/USER/REPO/releases/download/v1.10.1/DDLC_Offline_AyuGram_v1_10_1.plugin" download>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                        <span>Скачать плагин<small>.plugin · 149,96 МБ · Android / AyuGram</small></span>
+                    </a>
+                    <a class="btn btn-ghost btn-big" href="#install">Как установить</a>
+                </div>
+                <div class="checksum" role="group" aria-label="Контрольная сумма SHA-256">
+                    <span class="checksum-label">SHA-256</span>
+                    <code id="sha-full" class="sha" title="87340ef836b4c368116743396deead5702c94f55ba9df648b30ae005f90e48d4">87340ef836b4c368116743396deead5702c94f55ba9df648b30ae005f90e48d4</code>
+                    <button class="copy-btn" id="copy-sha" type="button">Копировать</button>
+                </div>
+                <ul class="stats" aria-label="Кратко о плагине">
+                    <li><b>4</b><span>акта + руты</span></li>
+                    <li><b>16 573</b><span>голосовых клипа</span></li>
+                    <li><b>54</b><span>трека</span></li>
+                    <li><b>10</b><span>стилей</span></li>
+                    <li><b>22</b><span>достижения</span></li>
+                </ul>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <figure class="mock mock-main">
+                    <img src="assets/img/menu_newyear.webp" alt="" width="1280" height="720" fetchpriority="high">
+                </figure>
+                <figure class="mock mock-sub">
+                    <img src="assets/img/doom_sayori.webp" alt="" width="1280" height="720" loading="lazy">
+                </figure>
+                <figure class="mock mock-sub2">
+                    <img src="assets/img/act1_highlight.webp" alt="" width="1280" height="720" loading="lazy">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section" id="features">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="kicker">Возможности</span>
+                <h2>Полноценная новелла внутри AyuGram</h2>
+                <p>Всё, что было в оригинальной игре, плюс бережные улучшения для телефона: крупные кнопки, автосохранение, русская и английская озвучка, стили и секреты.</p>
+            </div>
+            <div class="cards">
+                <article class="card">
+                    <div class="card-ico ico-pink"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15.5H6.5A2.5 2.5 0 004 21z"/><path d="M4 5.5V21M9 8h7M9 12h5"/></svg></div>
+                    <h3>Все 4 акта и маршруты</h3>
+                    <p>Дни 1–4, стихи, выходные с Сайори, Нацуки или Юри, школьный фестиваль, обе концовки, финальные титры с иллюстрациями.</p>
+                </article>
+                <article class="card">
+                    <div class="card-ico ico-violet"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 013 3v5a3 3 0 01-6 0V6a3 3 0 013-3z"/><path d="M5 11a7 7 0 0014 0M12 18v3M8.5 21h7"/></svg></div>
+                    <h3>Полная озвучка RU + EN</h3>
+                    <p>8 307 русских и 8 266 английских голосовых клипов — ничего не вырезано. Язык переключается в настройках, как и скорость текста.</p>
+                </article>
+                <article class="card">
+                    <div class="card-ico ico-gold"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.3 9.4l6.1-.8z"/></svg></div>
+                    <h3>10 стилей оформления</h3>
+                    <p>Original, Pink-purple, Blue-cyan, New Year, стили Сайори, Нацуки, Юри, Моники, Doom и Glitch Monika. Открываются по мере прохождения — и меняют весь интерфейс.</p>
+                </article>
+                <article class="card">
+                    <div class="card-ico ico-green"><svg viewBox="0 0 24 24"><path d="M12 3l7 2.8v5.4c0 4.4-2.9 8-7 9.8-4.1-1.8-7-5.4-7-9.8V5.8z"/><path d="M9.2 12.2l2 2 3.8-4"/></svg></div>
+                    <h3>Секретный режим Доктора Думы</h3>
+                    <p>Отдельная озвученная история, где вы играете <b>за</b> Доктора Думы: ветвление сюжета, выборы, фирменное окно диалога и достижение «Тот, кого боятся».</p>
+                </article>
+                <article class="card">
+                    <div class="card-ico ico-blue"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></div>
+                    <h3>Музыкальная комната · 54 трека</h3>
+                    <p>14 основных тем и 39 треков Актов II–IV/OST с оригинальными названиями, плюс скрытый <b>Back In Black (OST Iron Man)</b> — он открывается за прохождение истории Думы.</p>
+                </article>
+                <article class="card">
+                    <div class="card-ico ico-gold"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 01-8 0z"/><path d="M8 5H4.5a3 3 0 003.5 4M16 5h3.5a3 3 0 01-3.5 4M12 13v4M8 20h8"/></svg></div>
+                    <h3>22 достижения</h3>
+                    <p>14 обычных и 8 редких карточек: сюжетные вехи, обе концовки, стихи, маршруты, секреты — с фотографиями, тостами и отдельной страницей.</p>
+                </article>
+                <article class="card">
+                    <div class="card-ico ico-pink"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M3.5 12h17M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9z"/></svg></div>
+                    <h3>Полный офлайн</h3>
+                    <p>Все сцены, спрайты, музыка и голоса лежат внутри плагина. Интернет не нужен, а сохранения хранятся отдельно и переживают обновления.</p>
+                </article>
+                <article class="card">
+                    <div class="card-ico ico-green"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg></div>
+                    <h3>Всего ~150 МБ</h3>
+                    <p>В v1.10.1 вес уменьшен почти вдвое — с 287 до 150 МБ — без удаления голосов, треков и механик: та же игра, но легче для телефона.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SCREENSHOTS ================= -->
+    <section class="section section-alt" id="screens">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="kicker">Скриншоты</span>
+                <h2>Как это выглядит</h2>
+                <p>Снято прямо из игры. Нажмите на любой скриншот, чтобы открыть его крупно.</p>
+            </div>
+            <div class="chips" id="filters" role="tablist" aria-label="Категории скриншотов">
+                <button class="chip is-active" type="button" data-filter="all">Все</button>
+                <button class="chip" type="button" data-filter="menu">Меню и стили</button>
+                <button class="chip" type="button" data-filter="game">Основная игра</button>
+                <button class="chip" type="button" data-filter="doom">Доктор Дум</button>
+                <button class="chip" type="button" data-filter="extra">Музыка, справка, титры</button>
+            </div>
+            <div class="gallery" id="gallery">
+                <button class="shot" type="button" data-cat="menu" data-src="assets/img/menu_newyear.webp" data-cap="Главное меню · Новогодний стиль">
+                    <img src="assets/img/menu_newyear.webp" alt="Главное меню игры в новогоднем стиле: ёлка, подарки и гирлянды" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Главное меню · Новогодний стиль</span>
+                </button>
+                <button class="shot" type="button" data-cat="menu" data-src="assets/img/menu_pink.webp" data-cap="Главное меню · Pink-purple (по умолчанию)">
+                    <img src="assets/img/menu_pink.webp" alt="Главное меню в розово-фиолетовом стиле" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Главное меню · Pink-purple</span>
+                </button>
+                <button class="shot" type="button" data-cat="menu" data-src="assets/img/menu_blue.webp" data-cap="Главное меню · Blue-cyan">
+                    <img src="assets/img/menu_blue.webp" alt="Главное меню в сине-голубом стиле" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Главное меню · Blue-cyan</span>
+                </button>
+                <button class="shot" type="button" data-cat="menu" data-src="assets/img/menu_doom.webp" data-cap="Главное меню · стиль Doom">
+                    <img src="assets/img/menu_doom.webp" alt="Главное меню в стиле Doom" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Главное меню · стиль Doom</span>
+                </button>
+                <button class="shot" type="button" data-cat="menu" data-src="assets/img/menu_glitch.webp" data-cap="Главное меню · Glitch Monika">
+                    <img src="assets/img/menu_glitch.webp" alt="Главное меню в стиле Glitch Monika" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Главное меню · Glitch Monika</span>
+                </button>
+                <button class="shot" type="button" data-cat="menu" data-src="assets/img/settings.webp" data-cap="Настройки · выбор стиля игры">
+                    <img src="assets/img/settings.webp" alt="Панель настроек с выбором стиля игры" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Настройки · выбор стиля игры</span>
+                </button>
+                <button class="shot" type="button" data-cat="game" data-src="assets/img/act1_highlight.webp" data-cap="Акт 1 · говорящая героиня подсвечена">
+                    <img src="assets/img/act1_highlight.webp" alt="Акт 1: Нацуки говорит, остальные героини притемнены" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Акт 1 · подсветка говорящего</span>
+                </button>
+                <button class="shot" type="button" data-cat="game" data-src="assets/img/act1_newyear.webp" data-cap="Акт 1 · новогодний стиль">
+                    <img src="assets/img/act1_newyear.webp" alt="Акт 1 в новогоднем стиле" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Акт 1 · новогодний стиль</span>
+                </button>
+                <button class="shot" type="button" data-cat="game" data-src="assets/img/act1_four.webp" data-cap="Акт 1 · четыре героини без наложений">
+                    <img src="assets/img/act1_four.webp" alt="Четыре героини на одной сцене, расположены без наложений" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Акт 1 · 4 героини без наложений</span>
+                </button>
+                <button class="shot" type="button" data-cat="game" data-src="assets/img/act2_three.webp" data-cap="Акты 2–4 · сцена с тремя героинями">
+                    <img src="assets/img/act2_three.webp" alt="Акты 2–4: сцена с тремя героинями, говорит Нацуки" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Акты 2–4 · три героини</span>
+                </button>
+                <button class="shot" type="button" data-cat="game" data-src="assets/img/act2_two.webp" data-cap="Акты 2–4 · диалог двух героинь">
+                    <img src="assets/img/act2_two.webp" alt="Акты 2–4: диалог двух героинь" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Акты 2–4 · две героини</span>
+                </button>
+                <button class="shot" type="button" data-cat="doom" data-src="assets/img/doom_solo.webp" data-cap="Секретный режим · реплика Доктора Думы">
+                    <img src="assets/img/doom_solo.webp" alt="Секретный режим Доктора Думы: его фирменное зелёное окно диалога" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Секретный режим · окно Доктора Думы</span>
+                </button>
+                <button class="shot" type="button" data-cat="doom" data-src="assets/img/doom_sayori.webp" data-cap="Секретный режим · Саёри (вы играете за Думу)">
+                    <img src="assets/img/doom_sayori.webp" alt="Секретный режим: Саёри говорит, Дум — игрок и не отображается на сцене" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Секретный режим · Саёри говорит</span>
+                </button>
+                <button class="shot" type="button" data-cat="doom" data-src="assets/img/doom_yuri.webp" data-cap="Секретный режим · три героини на сцене">
+                    <img src="assets/img/doom_yuri.webp" alt="Секретный режим: три героини, говорит Юри" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Секретный режим · три героини</span>
+                </button>
+                <button class="shot" type="button" data-cat="doom" data-src="assets/img/doom_choice.webp" data-cap="Секретный режим · выбор варианта ответа">
+                    <img src="assets/img/doom_choice.webp" alt="Секретный режим: экран выбора ответа" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Секретный режим · выбор</span>
+                </button>
+                <button class="shot" type="button" data-cat="doom" data-src="assets/img/doom_long.webp" data-cap="Секретный режим · длинные строки не обрезаются">
+                    <img src="assets/img/doom_long.webp" alt="Секретный режим: длинная реплика занимает четыре строки, окно выросло вверх" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Секретный режим · длинный текст</span>
+                </button>
+                <button class="shot" type="button" data-cat="doom" data-src="assets/img/doom_end.webp" data-cap="Секретный режим · финал и открытые награды">
+                    <img src="assets/img/doom_end.webp" alt="Экран завершения секретного режима с открытым треком Back In Black" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Секретный режим · финал</span>
+                </button>
+                <button class="shot" type="button" data-cat="extra" data-src="assets/img/music_secret.webp" data-cap="Музыка · открытый трек Back In Black (OST Iron Man)">
+                    <img src="assets/img/music_secret.webp" alt="Музыкальная комната: играет секретный трек Back In Black" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Музыка · Back In Black открыт</span>
+                </button>
+                <button class="shot" type="button" data-cat="extra" data-src="assets/img/music_newyear.webp" data-cap="Музыка · 54 трека в новогоднем стиле">
+                    <img src="assets/img/music_newyear.webp" alt="Музыкальная комната в новогоднем стиле" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Музыка · 54 трека</span>
+                </button>
+                <button class="shot" type="button" data-cat="extra" data-src="assets/img/help.webp" data-cap="Справка · обновлённый путеводитель">
+                    <img src="assets/img/help.webp" alt="Страница справки с гайдом по стилям" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Справка · путеводитель</span>
+                </button>
+                <button class="shot" type="button" data-cat="extra" data-src="assets/img/achievements.webp" data-cap="Достижения · 22 карточки">
+                    <img src="assets/img/achievements.webp" alt="Страница достижений" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Достижения · 22 карточки</span>
+                </button>
+                <button class="shot" type="button" data-cat="extra" data-src="assets/img/credits.webp" data-cap="Титры">
+                    <img src="assets/img/credits.webp" alt="Финальные титры" loading="lazy" width="1280" height="720">
+                    <span class="shot-cap">Титры</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= INSTALL ================= -->
+    <section class="section" id="install">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="kicker">Установка</span>
+                <h2>Как установить плагин</h2>
+                <p>Нужен только телефон на Android с AyuGram (или совместимым форком с поддержкой плагинов). Займёт меньше минуты.</p>
+            </div>
+            <div class="install-grid">
+                <ol class="steps">
+                    <li>
+                        <span class="step-n">1</span>
+                        <div><h3>Скачайте файл</h3><p>Нажмите «Скачать плагин» — загрузится файл <code>DDLC_Offline_AyuGram_v1_10_1.plugin</code> (149,96 МБ). Сохраните его в «Загрузки».</p></div>
+                    </li>
+                    <li>
+                        <span class="step-n">2</span>
+                        <div><h3>Откройте файл</h3><p>Нажмите на скачанный файл в загрузках или файловом менеджере — AyuGram предложит установить плагин. Если окно не появилось: <b>Настройки → Плагины → «+» → выбрать файл</b>.</p></div>
+                    </li>
+                    <li>
+                        <span class="step-n">3</span>
+                        <div><h3>Включите плагин</h3><p>В списке плагинов появится <b>«Doki Doki Literature Club»</b>. Убедитесь, что переключатель включён (если он выключен — включите).</p></div>
+                    </li>
+                    <li>
+                        <span class="step-n">4</span>
+                        <div><h3>Запустите игру</h3><p>Откройте меню плагинов (или кнопку плагина в чате) и выберите <b>Doki Doki Literature Club</b> — откроется плавающее окно с игрой. Приятного чтения!</p></div>
+                    </li>
+                </ol>
+                <aside class="aside-card">
+                    <h3>Что понадобится</h3>
+                    <ul class="check-list">
+                        <li>Android-смартфон или планшет</li>
+                        <li>AyuGram (или форк с поддержкой плагинов), версия <b>11.12.0</b> и новее</li>
+                        <li>≈ 150 МБ для файла и место для его распаковки</li>
+                        <li>Интернет — только чтобы скачать файл</li>
+                    </ul>
+                    <div class="aside-note">
+                        <b>Обновляетесь с v1.10 или v1.9?</b> Просто установите новый файл поверх — идентификатор плагина тот же, а сохранения хранятся отдельно и останутся на месте.
+                    </div>
+                    <a class="btn btn-primary btn-full" href="https://github.com/USER/REPO/releases/download/v1.10.1/DDLC_Offline_AyuGram_v1_10_1.plugin" download>Скачать v1.10.1 · 149,96 МБ</a>
+                    <a class="link-quiet" href="https://github.com/USER/REPO/releases/download/v1.10.1/DDLC_Offline_AyuGram_v1_10_1.plugin.sha256" download>Контрольная сумма (.sha256)</a>
+                </aside-card>
+            </div>
+            <div class="tip">
+                <b>Совет:</b> если при вводе имени персонажа клавиатура не появилась с первого раза — коснитесь поля ввода ещё раз. В v1.10.1 окно само запрашивает фокус для клавиатуры, а после закрытия поля возвращает управление чату AyuGram.
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CHANGELOG ================= -->
+    <section class="section section-alt" id="changes">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="kicker">История версий</span>
+                <h2>Что нового</h2>
+                <p>Каждое обновление — только улучшения и исправления, без удаления контента.</p>
+            </div>
+            <div class="timeline">
+                <article class="release is-latest">
+                    <div class="release-head"><span class="ver">v1.10.1</span><span class="date">28 декабря 2026</span><span class="tag">актуальная</span></div>
+                    <ul>
+                        <li><b>Исправлен висячий вопрос о стихотворении</b> — «Кому мне показать своё стихотворение в следующий раз?» больше не появляется, когда все девочки уже прочитали стих.</li>
+                        <li><b>Текст в режиме Доктора Думы</b> — длинные реплики у конца истории больше не обрезаются: окно диалога само растёт вверх (до 4 строк).</li>
+                        <li><b>Клавиатура для имени персонажа</b> — окно игры теперь само открывает клавиатуру при вводе имени и не мешает переписке в AyuGram в остальное время.</li>
+                        <li><b>Спрайты и анимации</b> — сцены с четырьмя героинями и сцены Актов 2–4 без наложений, исчезающие спрайты не оставляют «призраков», появление и смена стали мягче.</li>
+                        <li><b>Вес уменьшен почти вдвое</b> — с 287 до 150 МБ: все голоса, треки и механики сохранены, пережаты только битрейты и картинки.</li>
+                        <li>Убрана кнопка-карандаш из шапки плагина, логотип-фавикон на всех страницах, переводится заголовок «Достижений».</li>
+                    </ul>
+                </article>
+                <article class="release">
+                    <div class="release-head"><span class="ver">v1.10</span><span class="date">27 декабря 2026</span></div>
+                    <ul>
+                        <li><b>10 стилей оформления</b> — Original, Pink-purple, Blue-cyan, New Year, Сайори, Нацуки, Юри, Моника, Doom, Glitch Monika; открываются по мере прохождения.</li>
+                        <li><b>Новогодний стиль</b> — ёлка, подарки, снег и гирлянды; новое главное меню.</li>
+                        <li><b>Подсветка говорящего</b> — в Акте 1 и Актах 2–4 говорящая героиня подсвечена, остальные притемнены.</li>
+                        <li><b>Режим Доктора Думы переработан</b> — вы играете за Думу, его фирменное окно только у него, переписан и переозвучен нарратив, новые анимации и финал.</li>
+                        <li><b>Back In Black (OST Iron Man)</b> — секретный трек в Музыкальной комнате за прохождение истории Думы.</li>
+                        <li>Новая справка, исправления меню после прохождения, Music, достижений и ввода в чате AyuGram.</li>
+                    </ul>
+                </article>
+                <article class="release">
+                    <div class="release-head"><span class="ver">v1.9</span><span class="date">27 декабря 2026</span></div>
+                    <ul>
+                        <li>Реакции Нацуки, Юри и Моники на стихи в Акте 2 (37 озвученных реплик).</li>
+                        <li>Оригинальные иллюстрации в титрах, ветвления в режиме Думы, канонические названия треков.</li>
+                        <li>Движок без <code>eval</code>, облегчённые голоса и музыка, крупные сенсорные кнопки.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="kicker">FAQ</span>
+                <h2>Частые вопросы</h2>
+            </div>
+            <div class="faq">
+                <details open>
+                    <summary>Плагин безопасный?</summary>
+                    <p>Да. Плагин — это Python-скрипт с встроенным ZIP-архивом игры; игра обслуживается локальным сервером на 127.0.0.1 и не обращается в интернет. Файл можно проверить по SHA-256 (указан выше и лежит рядом в <code>.sha256</code>).</p>
+                </details>
+                <details>
+                    <summary>Почему в списке плагинов нет иконки игры?</summary>
+                    <p>AyuGram умеет брать аватар плагина только из стикер-пака Telegram, поэтому мы не привязываем чужой стикер-пак. Логотип игры лежит внутри архива как <code>icon.png</code> и используется на экране «Справка» и как фавикон страниц.</p>
+                </details>
+                <details>
+                    <summary>Нужен ли интернет во время игры?</summary>
+                    <p>Нет. Всё — сцены, спрайты, фоны, музыка и озвучка — уже внутри плагина. Интернет нужен только для скачивания файла.</p>
+                </details>
+                <details>
+                    <summary>Куда сохраняется прогресс и не пропадёт ли он при обновлении?</summary>
+                    <p>Сохранения и настройки хранятся в отдельной папке данных плагина, а не внутри архива с игрой. Поэтому обновление на новую версию (с тем же идентификатором <code>ddlc_offline</code>) не стирает прогресс.</p>
+                </details>
+                <details>
+                    <summary>Чем v1.10.1 отличается от v1.10 по размеру и качеству?</summary>
+                    <p>Вес уменьшен с 287 до 150 МБ: голоса перекодированы в Opus 10 кбит/с (было 20), музыка — в 32 кбит/с, спрайты и арт — в более лёгкий WebP. Все 16 573 голосовых клипа, 54 трека и все спрайты на месте; для речи и фоновой музыки на телефоне разница почти незаметна.</p>
+                </details>
+                <details>
+                    <summary>Клавиатура не появляется при вводе имени — что делать?</summary>
+                    <p>В v1.10.1 это исправлено: при касании поля ввода окно игры временно получает фокус и открывает клавиатуру Android, а после закрытия поля снова освобождает его для чата. Если клавиатура не вышла с первого раза — коснитесь поля ещё раз.</p>
+                </details>
+                <details>
+                    <summary>Можно ли играть на ПК?</summary>
+                    <p>Сам плагин предназначен для Android-приложения AyuGram. Этот сайт адаптирован и для телефона, и для компьютера — с него удобно скачать файл и почитать описание. Для ПК есть официальная Doki Doki Literature Club Plus! в Steam.</p>
+                </details>
+                <details>
+                    <summary>Как удалить плагин?</summary>
+                    <p>Настройки → Плагины → выбрать «Doki Doki Literature Club» → удалить. Сохранения при желании можно удалить отдельно в данных плагина.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap footer-grid">
+        <div>
+            <a class="brand brand-foot" href="#top">
+                <img class="brand-logo" src="assets/img/logo-192.png" alt="" width="40" height="40">
+                <span class="brand-text"><strong>Doki Doki Literature Club</strong><small>офлайн-плагин для AyuGram · v1.10.1</small></span>
+            </a>
+            <p class="foot-note">Фанатский некоммерческий проект. Doki Doki Literature Club! © Team Salvato. Плагин не связан с Team Salvato и AyuGram.</p>
+        </div>
+        <div class="foot-col">
+            <b>Файл</b>
+            <span>DDLC_Offline_AyuGram_v1_10_1.plugin</span>
+            <span>149 961 803 байт · 143 МиБ</span>
+            <span class="mono" title="SHA-256">SHA-256: 87340ef8…e48d4</span>
+        </div>
+        <div class="foot-col">
+            <b>Разделы</b>
+            <a href="#features">Возможности</a>
+            <a href="#screens">Скриншоты</a>
+            <a href="#install">Установка</a>
+            <a href="#changes">История версий</a>
+            <a href="#faq">FAQ</a>
+        </div>
+        <div class="foot-col">
+            <b>Скачать</b>
+            <a href="https://github.com/USER/REPO/releases/download/v1.10.1/DDLC_Offline_AyuGram_v1_10_1.plugin" download>Плагин v1.10.1 (.plugin)</a>
+            <a href="https://github.com/USER/REPO/releases/download/v1.10.1/DDLC_Offline_AyuGram_v1_10_1.plugin.sha256" download>Контрольная сумма (.sha256)</a>
+        </div>
+    </div>
+    <div class="wrap foot-bottom"><span>© <span id="year">2026</span> DDLC Project</span><a href="#top">Наверх ↑</a></div>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+    <button class="lb-close" id="lb-close" type="button" aria-label="Закрыть">✕</button>
+    <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Предыдущий скриншот">‹</button>
+    <figure class="lb-figure">
+        <img id="lb-img" src="" alt="">
+        <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Следующий скриншот">›</button>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
